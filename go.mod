@@ -14,7 +14,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/computeoptimizer v1.21.5
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.91.0
 	github.com/aws/aws-sdk-go-v2/service/fis v1.14.6
-	github.com/aws/aws-sdk-go-v2/service/healthlake v1.15.6
+	github.com/aws/aws-sdk-go-v2/service/healthlake v1.15.7
 	github.com/aws/aws-sdk-go-v2/service/identitystore v1.16.6
 	github.com/aws/aws-sdk-go-v2/service/inspector2 v1.11.7
 	github.com/aws/aws-sdk-go-v2/service/ivschat v1.4.1
